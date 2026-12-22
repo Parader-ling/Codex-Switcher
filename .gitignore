@@ -1,0 +1,12 @@
+build/
+*.exe
+*.pdb
+*.lnk
+*.zip
+*.bin
+*.alias
+*.log
+*.db*
+auth.json*
+.codex/
+.vs/
